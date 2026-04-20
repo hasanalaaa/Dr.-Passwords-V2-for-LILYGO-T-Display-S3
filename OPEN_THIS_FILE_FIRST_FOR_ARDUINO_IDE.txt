@@ -1,0 +1,5 @@
+If you want a single file to open/copy directly in Arduino IDE, use:
+PASTE_THIS_IN_ARDUINO_IDE.ino
+
+This file is the same full Arduino IDE code, copied here to make it easier to find.
+No code was changed.

@@ -1,0 +1,2 @@
+title,url,username,password,notes,otpAuth
+Example,https://example.com,user@example.com,ExamplePassword123!,Imported from Apple,otpauth://totp/Example?secret=JBSWY3DPEHPK3PXP&issuer=Example

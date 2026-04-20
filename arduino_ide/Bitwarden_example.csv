@@ -1,0 +1,2 @@
+folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
+,0,login,Example,Imported from Bitwarden,,,https://example.com,user@example.com,ExamplePassword123!,JBSWY3DPEHPK3PXP

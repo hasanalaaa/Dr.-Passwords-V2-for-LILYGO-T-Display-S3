@@ -1,0 +1,1 @@
+Dr. Passwords V2 for LILYGO T-Display-S3 with local grouped account management, offline-friendly icons, USB/BLE HID, TOTP, encrypted storage, and secure Wi-Fi portal.

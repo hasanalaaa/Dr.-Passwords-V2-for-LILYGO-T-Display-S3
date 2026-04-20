@@ -1,0 +1,14 @@
+Original project notice
+=======================
+
+The original project files uploaded in this conversation state that the project is for:
+- educational use
+- personal use
+
+And that:
+- selling the project is not allowed
+- commercial use is not allowed
+without the original creator's permission.
+
+This V2.3 package is a derivative build prepared from that uploaded source context.
+Keep the original author's licensing terms in mind before redistributing, selling, or commercializing any variant.
